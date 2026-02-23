@@ -1,0 +1,22 @@
+/*
+*OOPSBannerApp UC5
+*
+*@author Murali
+*@version 5.0 
+*/
+
+public class UC5{
+    public static void main(String[] args) {
+        String[] lines = {
+            String.join(" ","   *** " , " " , "     *** " , " " , "   ****** " , " " , "       *****  "  ),
+            String.join(" "," **   ** " , " " , " **   ** " , " " , " **    ** " , " " , "   **     ** "),
+            String.join(" "," **   ** " , " " , " **   ** " , " " , " **    ** " , " " , " ** "),
+            String.join(" "," **   ** " , " " , " **   ** " , " " , " ****** " , " " , "      ***** "),
+            String.join(" "," **   ** " , " " , " **   ** " , " " , " ** " , " " , "               ** "),
+            String.join(" "," **   ** " , " " , " **   ** " , " " , " ** " , " " , "     **      ** "),
+            String.join(" ","   *** " , " " , "     *** " , " " , "   ** " , " " , "        ***** ")
+        };
+    for(String line : lines){
+        System.out.println(line);
+    }
+}}
